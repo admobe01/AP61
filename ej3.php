@@ -55,8 +55,6 @@ class Empleado {
 }
 
 $primero = new Empleado('Adrian',10,8);
-echo "ANTES DE SUBIDA " . $primero -> getNom() . " su salario neto es de " . $primero -> getInfo() . "<br>";
-
 $primero->AddSal();
 $primero->AddWork();
 
