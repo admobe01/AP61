@@ -49,7 +49,6 @@ class Empleado {
         if($horas > 6){
 
             $this -> salarioHora += 5;
-
         }
     }
 }
